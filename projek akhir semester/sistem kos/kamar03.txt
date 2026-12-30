@@ -1,0 +1,10 @@
+kamar 03 berisi perlengkapan
+seperti :
+1. kasur
+2. lemari
+3. meja
+4. kursi
+5. kipas angin
+6. free Wifi
+dan include fasilitas kamar mandi dalam
+dengan biaya sewa 1.500.000/bulan
